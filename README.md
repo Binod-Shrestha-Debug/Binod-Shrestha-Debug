@@ -3,25 +3,25 @@
      GitHub: Binod-Shrestha-Debug
 ====================================================== -->
 
+
 <div align="center">
 
 <img src="./assets/banner_binod.png" width="100%" alt="Binod Shrestha | Business Analyst"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/DATA-ANALYST-0D9488?style=for-the-badge&labelColor=111827" alt="Business Analyst"/>
+<img src="https://img.shields.io/badge/BUSINESS-ANALYST-0D9488?style=for-the-badge&labelColor=111827" alt="Business Analyst"/>
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 
-<div align="center">
+<br/><br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1000&color=0D9488&center=true&vCenter=true&width=800&height=100&lines=Hello,+I+am+Binod+Shrestha+%F0%9F%91%8B;I+am+a+Data+Analyst+%F0%9F%93%8A"
-       alt="Hello,I am Binod Shrestha | I am a Business Analyst"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1000&color=0D9488&center=true&vCenter=true&width=800&height=100&lines=Hello,+I+am+Binod+Shrestha+%F0%9F%91%8B;I+am+a+Business+Analyst+%F0%9F%93%8A"
+       alt="Hello, I am Binod Shrestha | I am a Business Analyst"/>
 </a>
 
 </div>
-
 
 <h3>Business Analyst · Python · SQL · Business Analytics</h3>
 
