@@ -6,8 +6,7 @@
 
 <div align="center">
 
-<img src="./assets/banner_binod.png" width="100%" alt="Binod Shrestha | Business Analyst"/>
-
+<img src="./Business%20Analyst%20Analytics%20Banner.png" width="100%" alt="Binod Shrestha | Business Analyst"/>
 <br/><br/>
 
 <img src="https://img.shields.io/badge/BUSINESS-ANALYST-0D9488?style=for-the-badge&labelColor=111827" alt="Business Analyst"/>
